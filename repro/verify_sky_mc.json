@@ -1,0 +1,85 @@
+{
+  "config": {
+    "h_m": 0.7,
+    "tilt_deg": 60,
+    "cell_m": 0.25,
+    "n_slope": 8,
+    "grid_bands": [
+      [
+        12,
+        0.25
+      ],
+      [
+        50,
+        1.0
+      ],
+      [
+        200,
+        4.0
+      ],
+      [
+        800,
+        16.0
+      ],
+      [
+        3200,
+        64.0
+      ]
+    ],
+    "seed": 20261211,
+    "n_rays": 200000,
+    "centre_point_m": [
+      0.4125000000000001,
+      0.62,
+      0.0
+    ]
+  },
+  "convergence": {
+    "n=2": {
+      "c_fsky_rear": 0.65156,
+      "c_fsky_front": 0.24457
+    },
+    "n=4": {
+      "c_fsky_rear": 0.65171,
+      "c_fsky_front": 0.24454
+    },
+    "n=8": {
+      "c_fsky_rear": 0.65176,
+      "c_fsky_front": 0.24454
+    }
+  },
+  "effect": {
+    "old_unweighted": {
+      "c_fsky_rear": 0.6752,
+      "c_fsky_front": 0.2435
+    },
+    "new_cosine_weighted": {
+      "c_fsky_rear": 0.6517,
+      "c_fsky_front": 0.2445
+    },
+    "change_pct": {
+      "c_fsky_rear": -3.48,
+      "c_fsky_front": 0.42
+    }
+  },
+  "centre_point": {
+    "quadrature": {
+      "f_sky_cosine_weighted": 0.7333,
+      "f_sky_unweighted": 0.836
+    },
+    "monte_carlo": {
+      "f_sky_cosine_weighted": 0.7322,
+      "f_sky_unweighted": 0.8362,
+      "se_cosine_weighted": 0.0014,
+      "se_unweighted": 0.0008
+    }
+  },
+  "checks": {
+    "convergence_n2": true,
+    "convergence_n4": true,
+    "convergence_n8": true,
+    "effect_old": true,
+    "effect_new": true,
+    "mc_agrees_with_quadrature": true
+  }
+}

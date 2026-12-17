@@ -1,0 +1,454 @@
+{
+  "bifacialvf_version": "0.2.0 (pvBackSH diagnostic only)",
+  "grid": "A9 J1 stretched grid (+/-3200 m)",
+  "model": "SRVF 3D row, tilt 60, E5 front, Faiman, gammas -0.28/-0.42 %/degC, P_flash 288/251 W, IQ6+ 290 W AC",
+  "measured": {
+    "months": [
+      "2019-06",
+      "2019-07",
+      "2019-08",
+      "2019-09",
+      "2019-10",
+      "2020-03",
+      "2020-04",
+      "2020-05",
+      "2020-06",
+      "2020-07"
+    ],
+    "gain_meas_pct": [
+      27.0,
+      27.0,
+      17.0,
+      14.0,
+      13.0,
+      17.0,
+      20.0,
+      17.0,
+      24.0,
+      25.0
+    ],
+    "qrear_meas_pct": [
+      23.0,
+      21.0,
+      16.0,
+      13.0,
+      13.0,
+      28.0,
+      25.0,
+      18.0,
+      22.0,
+      22.0
+    ]
+  },
+  "predictive_interval": {
+    "2019-06": {
+      "gain": [
+        25.3,
+        34.87
+      ],
+      "qrear": [
+        18.26,
+        24.52
+      ]
+    },
+    "2019-07": {
+      "gain": [
+        24.74,
+        34.2
+      ],
+      "qrear": [
+        17.92,
+        24.11
+      ]
+    },
+    "2019-08": {
+      "gain": [
+        16.27,
+        23.91
+      ],
+      "qrear": [
+        13.47,
+        19.03
+      ]
+    },
+    "2019-09": {
+      "gain": [
+        10.79,
+        16.61
+      ],
+      "qrear": [
+        9.42,
+        14.04
+      ]
+    },
+    "2019-10": {
+      "gain": [
+        7.38,
+        11.61
+      ],
+      "qrear": [
+        8.56,
+        12.07
+      ]
+    },
+    "2020-03": {
+      "gain": [
+        13.37,
+        21.36
+      ],
+      "qrear": [
+        20.28,
+        26.63
+      ]
+    },
+    "2020-04": {
+      "gain": [
+        19.86,
+        29.45
+      ],
+      "qrear": [
+        20.07,
+        26.55
+      ]
+    },
+    "2020-05": {
+      "gain": [
+        16.05,
+        23.48
+      ],
+      "qrear": [
+        12.85,
+        18.48
+      ]
+    },
+    "2020-06": {
+      "gain": [
+        22.27,
+        31.28
+      ],
+      "qrear": [
+        16.17,
+        22.19
+      ]
+    },
+    "2020-07": {
+      "gain": [
+        23.29,
+        32.5
+      ],
+      "qrear": [
+        17.72,
+        23.78
+      ]
+    }
+  },
+  "per_h": {
+    "0.4": {
+      "gain_pred": [
+        29.0,
+        28.35,
+        19.1,
+        12.87,
+        9.03,
+        15.97,
+        23.25,
+        19.08,
+        25.85,
+        26.92
+      ],
+      "qrear_pred": [
+        20.69,
+        20.32,
+        15.57,
+        11.08,
+        9.94,
+        22.15,
+        22.15,
+        15.14,
+        18.58,
+        20.17
+      ],
+      "gain_rmse_pp": 2.24,
+      "gain_bias_pp": 0.84,
+      "gain_coverage": 9,
+      "H1_pass": true,
+      "qrear_rmse_pp": 2.91,
+      "qrear_bias_pp": -2.52,
+      "qrear_coverage": 8,
+      "H2_pass": false,
+      "joint_pass": false
+    },
+    "0.5": {
+      "gain_pred": [
+        29.51,
+        28.84,
+        19.41,
+        13.15,
+        9.21,
+        16.49,
+        23.77,
+        19.29,
+        26.26,
+        27.29
+      ],
+      "qrear_pred": [
+        21.02,
+        20.64,
+        15.79,
+        11.31,
+        10.1,
+        22.72,
+        22.55,
+        15.29,
+        18.86,
+        20.41
+      ],
+      "gain_rmse_pp": 2.46,
+      "gain_bias_pp": 1.22,
+      "gain_coverage": 9,
+      "H1_pass": true,
+      "qrear_rmse_pp": 2.63,
+      "qrear_bias_pp": -2.23,
+      "qrear_coverage": 8,
+      "H2_pass": false,
+      "joint_pass": false
+    },
+    "0.6": {
+      "gain_pred": [
+        29.78,
+        29.05,
+        19.7,
+        13.42,
+        9.35,
+        16.92,
+        24.23,
+        19.44,
+        26.42,
+        27.46
+      ],
+      "qrear_pred": [
+        21.18,
+        20.77,
+        16.0,
+        11.53,
+        10.21,
+        23.12,
+        23.04,
+        15.41,
+        18.96,
+        20.52
+      ],
+      "gain_rmse_pp": 2.62,
+      "gain_bias_pp": 1.48,
+      "gain_coverage": 9,
+      "H1_pass": true,
+      "qrear_rmse_pp": 2.43,
+      "qrear_bias_pp": -2.03,
+      "qrear_coverage": 8,
+      "H2_pass": false,
+      "joint_pass": false
+    },
+    "0.7": {
+      "gain_pred": [
+        30.02,
+        29.38,
+        19.95,
+        13.62,
+        9.46,
+        17.28,
+        24.65,
+        19.63,
+        26.62,
+        27.74
+      ],
+      "qrear_pred": [
+        21.33,
+        20.98,
+        16.18,
+        11.69,
+        10.3,
+        23.63,
+        23.35,
+        15.56,
+        19.1,
+        20.7
+      ],
+      "gain_rmse_pp": 2.81,
+      "gain_bias_pp": 1.73,
+      "gain_coverage": 9,
+      "H1_pass": true,
+      "qrear_rmse_pp": 2.23,
+      "qrear_bias_pp": -1.82,
+      "qrear_coverage": 8,
+      "H2_pass": true,
+      "joint_pass": true
+    },
+    "0.8": {
+      "gain_pred": [
+        30.34,
+        29.63,
+        20.19,
+        13.82,
+        9.56,
+        17.57,
+        24.98,
+        19.77,
+        26.84,
+        27.92
+      ],
+      "qrear_pred": [
+        21.54,
+        21.14,
+        16.35,
+        11.85,
+        10.39,
+        24.02,
+        23.7,
+        15.66,
+        19.25,
+        20.81
+      ],
+      "gain_rmse_pp": 2.99,
+      "gain_bias_pp": 1.96,
+      "gain_coverage": 9,
+      "H1_pass": true,
+      "qrear_rmse_pp": 2.06,
+      "qrear_bias_pp": -1.63,
+      "qrear_coverage": 8,
+      "H2_pass": true,
+      "joint_pass": true
+    },
+    "0.9": {
+      "gain_pred": [
+        30.54,
+        29.82,
+        20.39,
+        13.98,
+        9.63,
+        17.83,
+        25.26,
+        19.9,
+        26.97,
+        28.09
+      ],
+      "qrear_pred": [
+        21.66,
+        21.26,
+        16.5,
+        11.98,
+        10.45,
+        24.27,
+        23.92,
+        15.77,
+        19.34,
+        20.92
+      ],
+      "gain_rmse_pp": 3.14,
+      "gain_bias_pp": 2.14,
+      "gain_coverage": 9,
+      "H1_pass": false,
+      "qrear_rmse_pp": 1.95,
+      "qrear_bias_pp": -1.49,
+      "qrear_coverage": 8,
+      "H2_pass": true,
+      "joint_pass": false
+    },
+    "1.0": {
+      "gain_pred": [
+        30.7,
+        30.05,
+        20.55,
+        14.1,
+        9.69,
+        18.0,
+        25.52,
+        20.02,
+        27.11,
+        28.26
+      ],
+      "qrear_pred": [
+        21.76,
+        21.4,
+        16.61,
+        12.07,
+        10.5,
+        24.5,
+        24.18,
+        15.85,
+        19.43,
+        21.03
+      ],
+      "gain_rmse_pp": 3.28,
+      "gain_bias_pp": 2.3,
+      "gain_coverage": 9,
+      "H1_pass": false,
+      "qrear_rmse_pp": 1.85,
+      "qrear_bias_pp": -1.37,
+      "qrear_coverage": 8,
+      "H2_pass": true,
+      "joint_pass": false
+    }
+  },
+  "passing_h_joint": [
+    0.7,
+    0.8
+  ],
+  "verdict": "CONDITIONAL on h in [0.70, 0.80] m",
+  "inversion_diagnostic": {
+    "2019-06": {
+      "gain_meas": 27.0,
+      "qrear_meas": 23.0,
+      "gain_minus_qrear_meas_pp": 4.0,
+      "gain_pred_h0p70": 30.017,
+      "qrear_pred_h0p70": 21.332,
+      "gain_minus_qrear_pred_pp": 8.7
+    },
+    "2020-03": {
+      "gain_meas": 17.0,
+      "qrear_meas": 28.0,
+      "gain_minus_qrear_meas_pp": -11.0,
+      "gain_pred_h0p70": 17.277,
+      "qrear_pred_h0p70": 23.63,
+      "gain_minus_qrear_pred_pp": -6.4
+    },
+    "note": "Measured: gain ABOVE Qrear in Jun-19 (+4 pp) and BELOW in Mar-20 (-11 pp). Model reproduces the inversion iff the predicted differences have the same signs."
+  },
+  "pvbacksh_check": {
+    "2019-06": {
+      "daylight_hours": 617,
+      "pvbacksh_eq_1_hours": 360,
+      "pvbacksh_eq_1_share_of_daylight_pct": 58.3,
+      "azimuth_sectors_of_pvbacksh1_hours": {
+        "north_azm<45_or>315": 0,
+        "east_45-135": 118,
+        "south_135-225": 122,
+        "west_225-315": 120
+      },
+      "srvf_rear_beam_at_pvbacksh1_Wh_m2": 0.0,
+      "srvf_rear_beam_total_Wh_m2": 18173.5,
+      "beam_at_pvbacksh1_share_pct": 0.0,
+      "harmonized_perez_beam_with_shade_Wh_m2": 19903.4,
+      "harmonized_perez_beam_no_shade_Wh_m2": 19903.4,
+      "shade_suppresses_beam_by_pct": 0.0
+    },
+    "2020-03-15-31": {
+      "daylight_hours": 209,
+      "pvbacksh_eq_1_hours": 204,
+      "pvbacksh_eq_1_share_of_daylight_pct": 97.6,
+      "azimuth_sectors_of_pvbacksh1_hours": {
+        "north_azm<45_or>315": 0,
+        "east_45-135": 51,
+        "south_135-225": 102,
+        "west_225-315": 51
+      },
+      "srvf_rear_beam_at_pvbacksh1_Wh_m2": 0.0,
+      "srvf_rear_beam_total_Wh_m2": 0.0,
+      "beam_at_pvbacksh1_share_pct": 0.0,
+      "harmonized_perez_beam_with_shade_Wh_m2": 0.0,
+      "harmonized_perez_beam_no_shade_Wh_m2": 0.0,
+      "shade_suppresses_beam_by_pct": 0.0
+    },
+    "note": "pvBackSH = 1.0 means the ground-shade factor fully covers the back-surface cell rows in bifacialvf's low-level call. If the SRVF rear beam at those hours is ~0 by incidence (cos AOI_rear <= 0), the shade factor is immaterial; a nonzero share means it suppresses real morning/evening beam."
+  },
+  "token_usage_subrouter": "0 in / 0 out (local Python only)"
+}

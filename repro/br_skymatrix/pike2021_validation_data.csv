@@ -1,0 +1,43 @@
+# Pike et al. 2021 (Energies 14, 1210) — digitized validation data for Stage 3 expert test
+# Source: Pike, Whitney, Wilber & Stein 2021, DOI 10.3390/en14041210 (OA, MDPI).
+# Site: ACEP Solar PV Test Site, University of Alaska Fairbanks, 64.8 N, 147.7 W.
+# South-facing modules at 60 deg tilt: S60B1/S60B2 bifacial (Sunpreme Maxima GxB-310,
+# flash front Pmp 286/290 W, bifaciality factor 0.94 Sandia flash test),
+# S60M1/S60M2 monofacial (Suniva OPT270-60-4-1B0, flash front Pmp 251/251 W).
+# Temperature coefficients (paper text, read as %/degC): bifacial -0.28, monofacial -0.42.
+# Gain = Eq.2 (Stein et al.): 100% * ((NME_B1+NME_B2)/(NME_M1+NME_M2) - 1).
+# Qrear fraction = Eq.4 as printed: phi * sum(Qrear) / (sum(QPOA) + sum(Qrear)).
+# Digitization: gain and Qrear are PRINTED integer labels on Fig.3/Fig.5 bars (+/-0.5 pp).
+# NME values read off Fig.3 bar heights (+/-2-3 kWh/kWp). Albedo is the monthly mean read
+# off the Fig.5 dashed line (+/-0.05; April is a falling monthly mean, see notes).
+# GHI measured read off Fig.2 bar heights (+/-5 kWh/m2, full calendar month).
+# GHI NASA POWER = NASA POWER hourly CERES SYN1deg, 64.8 N, -147.7 W, summed per calendar month.
+# Day masks: Mar 2020 starts 15 Mar (1 Nov 2019-14 Mar 2020 filtered); Jun 2020 is 1-12 Jun only
+# (wiring failure 13 Jun-1 Jul 2020); Jul 2020 is 2-31 Jul only. Nov 2019-Feb 2020 excluded.
+# Oct 2019, Mar 2020, Apr 2020 gains use S60B2/S60M2 only (S60M1 suspected MPPT fault).
+# June 2020 NME is low because only 12 days of production were recorded.
+month,days_included,gain_meas_pct,qrear_meas_pct,albedo_monthly,ghi_meas_kwh_m2,ghi_nasa_kwh_m2,nme_b1_kwh_kwp,nme_b2_kwh_kwp,nme_m1_kwh_kwp,nme_m2_kwh_kwp,notes
+2019-06,2019-06-01:2019-06-30,27,23,0.21,183,175.9,198,197,156,155,full month
+2019-07,2019-07-01:2019-07-31,27,21,0.22,147,138.2,163,160,127,127,full month
+2019-08,2019-08-01:2019-08-31,17,16,0.22,110,104.5,140,139,118,118,full month
+2019-09,2019-09-01:2019-09-30,14,13,0.23,75,72.5,121,120,105,104,full month
+2019-10,2019-10-01:2019-10-31,13,13,0.24,24,24.7,57,56,42,47,full month; gain from B2/M2 only (S60M1 MPPT fault)
+2020-03,2020-03-15:2020-03-31,17,28,0.83,64,71.1,72,72,28,63,15-31 Mar only; S60M1 value 28 is the faulty MPPT reading, excluded from gain; GHI values are full-month
+2020-04,2020-04-01:2020-04-30,20,25,0.55,119,122.8,180,178,139,149,full month; gain from B2/M2 only (S60M1 MPPT fault); albedo is a falling monthly mean (snowmelt, ~0.85 early Apr to ~0.25 late Apr)
+2020-05,2020-05-01:2020-05-31,17,18,0.13,182,174.1,200,198,171,170,full month
+2020-06,2020-06-01:2020-06-12,24,22,0.15,162,153.1,80,79,66,65,1-12 Jun only (wiring failure 13 Jun-1 Jul); GHI values are full-month
+2020-07,2020-07-02:2020-07-31,25,22,0.18,155,145.7,162,161,129,128,2-31 Jul only; GHI values are full-month
+# Overall measured gain for the whole filtered dataset: 21% (paper text, Section 4).
+# Monthly GHI cross-check (NASA POWER monthly sums vs monthly site GHI digitised from
+# Pike Fig. 2 bar heights, +/-5 kWh/m2 per reading): mean relative bias -1.7% (NASA POWER
+# lower; mean of the ten monthly (NASA-meas)/meas values); monthly deviations -6.0% to
+# +3.2% except Mar 2020 (+11.1%, full-month comparison; the 15-31 Mar sub-period is not
+# separable from Fig.2). WITHDRAWN 2026-12-10 (v3 audit): an earlier comment claimed a
+# -4.6% mean bias; that figure does not reproduce from these columns under any standard
+# definition (mean -1.7%, energy-weighted -3.1%) and no script ever computed it, so it
+# is treated as an untraceable assertion and removed from the paper. No missing hourly
+# values (10248 rows).
+# Clipping (Table 3): S60B1 5220 min / 127 days; S60B2 5564 min / 128 days; S60M1 5 min / 2 days;
+# S60M2 117 min / 3 days. Modelled clipping loss 1.3/1.4 kWh per south bifacial module, Mar+Apr 2020.
+# Inverter: Enphase IQ6+ microinverter, 290 W AC max. Dataset: 408 days, 587524 min.
+# Temperature range during study: -37.9 to +30.9 degC. No snow clearing at the site.

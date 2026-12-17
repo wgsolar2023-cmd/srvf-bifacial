@@ -1,0 +1,357 @@
+{
+  "note": "post-hoc weather-source sensitivity; not preregistered; no parameter changed",
+  "per_h": {
+    "0.4": {
+      "nasa_power": {
+        "gain_rmse_pp": 3.14,
+        "gain_bias_pp": 2.52,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.83,
+        "qrear_bias_pp": -0.36,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 2.88
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 2.25,
+        "gain_bias_pp": 0.85,
+        "gain_coverage": 8,
+        "H1_pass": true,
+        "qrear_rmse_pp": 2.92,
+        "qrear_bias_pp": -2.54,
+        "qrear_coverage": 8,
+        "H2_pass": false,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.39
+      }
+    },
+    "0.5": {
+      "nasa_power": {
+        "gain_rmse_pp": 3.45,
+        "gain_bias_pp": 2.87,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.74,
+        "qrear_bias_pp": -0.1,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 2.97
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 2.47,
+        "gain_bias_pp": 1.23,
+        "gain_coverage": 8,
+        "H1_pass": true,
+        "qrear_rmse_pp": 2.64,
+        "qrear_bias_pp": -2.25,
+        "qrear_coverage": 8,
+        "H2_pass": false,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.48
+      }
+    },
+    "0.6": {
+      "nasa_power": {
+        "gain_rmse_pp": 3.67,
+        "gain_bias_pp": 3.12,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.71,
+        "qrear_bias_pp": 0.09,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.03
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 2.64,
+        "gain_bias_pp": 1.49,
+        "gain_coverage": 8,
+        "H1_pass": true,
+        "qrear_rmse_pp": 2.44,
+        "qrear_bias_pp": -2.04,
+        "qrear_coverage": 8,
+        "H2_pass": false,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.53
+      }
+    },
+    "0.7": {
+      "nasa_power": {
+        "gain_rmse_pp": 3.9,
+        "gain_bias_pp": 3.37,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.69,
+        "qrear_bias_pp": 0.29,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.08
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 2.84,
+        "gain_bias_pp": 1.75,
+        "gain_coverage": 8,
+        "H1_pass": true,
+        "qrear_rmse_pp": 2.24,
+        "qrear_bias_pp": -1.84,
+        "qrear_coverage": 8,
+        "H2_pass": true,
+        "joint_pass": true,
+        "gain_minus_qrear_bias_pp": 3.59
+      }
+    },
+    "0.8": {
+      "nasa_power": {
+        "gain_rmse_pp": 4.11,
+        "gain_bias_pp": 3.58,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.7,
+        "qrear_bias_pp": 0.46,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.12
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 3.02,
+        "gain_bias_pp": 1.98,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 2.07,
+        "qrear_bias_pp": -1.65,
+        "qrear_coverage": 8,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.63
+      }
+    },
+    "0.9": {
+      "nasa_power": {
+        "gain_rmse_pp": 4.27,
+        "gain_bias_pp": 3.75,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.73,
+        "qrear_bias_pp": 0.59,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.16
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 3.17,
+        "gain_bias_pp": 2.16,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.96,
+        "qrear_bias_pp": -1.51,
+        "qrear_coverage": 8,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.67
+      }
+    },
+    "1.0": {
+      "nasa_power": {
+        "gain_rmse_pp": 4.42,
+        "gain_bias_pp": 3.9,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.77,
+        "qrear_bias_pp": 0.7,
+        "qrear_coverage": 9,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.2
+      },
+      "pvgis_era5": {
+        "gain_rmse_pp": 3.31,
+        "gain_bias_pp": 2.31,
+        "gain_coverage": 8,
+        "H1_pass": false,
+        "qrear_rmse_pp": 1.87,
+        "qrear_bias_pp": -1.38,
+        "qrear_coverage": 8,
+        "H2_pass": true,
+        "joint_pass": false,
+        "gain_minus_qrear_bias_pp": 3.69
+      }
+    }
+  },
+  "split_h070": {
+    "nasa_power": {
+      "h_m": 0.7,
+      "n_months": 10,
+      "nme_bi_rmse_kwh_kwp": 16.69,
+      "nme_bi_bias_kwh_kwp": 13.97,
+      "nme_bi_bias_pct_mean": 11.1,
+      "nme_mo_rmse_kwh_kwp": 10.88,
+      "nme_mo_bias_kwh_kwp": 8.27,
+      "nme_mo_bias_pct_mean": 8.5,
+      "months_bi_overpredicted": 10,
+      "months_mo_overpredicted": 9,
+      "months_mo_underpredicted": 1,
+      "digitisation_uncertainty_kwh_kwp_per_reading": "+/-2-3"
+    },
+    "pvgis_era5": {
+      "h_m": 0.7,
+      "n_months": 10,
+      "nme_bi_rmse_kwh_kwp": 20.92,
+      "nme_bi_bias_kwh_kwp": 18.48,
+      "nme_bi_bias_pct_mean": 14.4,
+      "nme_mo_rmse_kwh_kwp": 14.95,
+      "nme_mo_bias_kwh_kwp": 13.15,
+      "nme_mo_bias_pct_mean": 13.3,
+      "months_bi_overpredicted": 10,
+      "months_mo_overpredicted": 10,
+      "months_mo_underpredicted": 0,
+      "digitisation_uncertainty_kwh_kwp_per_reading": "+/-2-3"
+    }
+  },
+  "monthly_ghi_and_diffuse": {
+    "2019-06": {
+      "ghi_pike_kwh_m2": 183.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 175.9,
+        "diffuse_fraction": 0.537,
+        "ghi_rel_diff_pct": -3.88
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 190.9,
+        "diffuse_fraction": 0.3,
+        "ghi_rel_diff_pct": 4.32
+      }
+    },
+    "2019-07": {
+      "ghi_pike_kwh_m2": 147.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 138.2,
+        "diffuse_fraction": 0.657,
+        "ghi_rel_diff_pct": -5.99
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 162.6,
+        "diffuse_fraction": 0.362,
+        "ghi_rel_diff_pct": 10.61
+      }
+    },
+    "2019-08": {
+      "ghi_pike_kwh_m2": 110.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 104.5,
+        "diffuse_fraction": 0.637,
+        "ghi_rel_diff_pct": -5.0
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 98.2,
+        "diffuse_fraction": 0.427,
+        "ghi_rel_diff_pct": -10.73
+      }
+    },
+    "2019-09": {
+      "ghi_pike_kwh_m2": 75.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 72.5,
+        "diffuse_fraction": 0.624,
+        "ghi_rel_diff_pct": -3.33
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 72.1,
+        "diffuse_fraction": 0.405,
+        "ghi_rel_diff_pct": -3.87
+      }
+    },
+    "2019-10": {
+      "ghi_pike_kwh_m2": 24.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 24.7,
+        "diffuse_fraction": 0.717,
+        "ghi_rel_diff_pct": 2.92
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 23.9,
+        "diffuse_fraction": 0.59,
+        "ghi_rel_diff_pct": -0.42
+      }
+    },
+    "2020-03": {
+      "ghi_pike_kwh_m2": 64.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 71.1,
+        "diffuse_fraction": 0.554,
+        "ghi_rel_diff_pct": 11.09
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 63.5,
+        "diffuse_fraction": 0.451,
+        "ghi_rel_diff_pct": -0.78
+      }
+    },
+    "2020-04": {
+      "ghi_pike_kwh_m2": 119.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 122.8,
+        "diffuse_fraction": 0.54,
+        "ghi_rel_diff_pct": 3.19
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 113.1,
+        "diffuse_fraction": 0.421,
+        "ghi_rel_diff_pct": -4.96
+      }
+    },
+    "2020-05": {
+      "ghi_pike_kwh_m2": 182.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 174.1,
+        "diffuse_fraction": 0.451,
+        "ghi_rel_diff_pct": -4.34
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 184.1,
+        "diffuse_fraction": 0.286,
+        "ghi_rel_diff_pct": 1.15
+      }
+    },
+    "2020-06": {
+      "ghi_pike_kwh_m2": 162.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 153.1,
+        "diffuse_fraction": 0.604,
+        "ghi_rel_diff_pct": -5.49
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 168.9,
+        "diffuse_fraction": 0.354,
+        "ghi_rel_diff_pct": 4.26
+      }
+    },
+    "2020-07": {
+      "ghi_pike_kwh_m2": 155.0,
+      "nasa_power": {
+        "ghi_kwh_m2": 145.7,
+        "diffuse_fraction": 0.646,
+        "ghi_rel_diff_pct": -6.0
+      },
+      "pvgis_era5": {
+        "ghi_kwh_m2": 149.1,
+        "diffuse_fraction": 0.429,
+        "ghi_rel_diff_pct": -3.81
+      }
+    }
+  },
+  "diffuse_fraction_10_months": {
+    "nasa_power": 0.58,
+    "pvgis_era5": 0.37
+  },
+  "ghi_mean_rel_diff_vs_pike_pct": {
+    "nasa_power": -1.68,
+    "pvgis_era5": -0.42
+  }
+}

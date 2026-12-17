@@ -1,0 +1,105 @@
+{
+  "bifacialvf_version": "0.2.0 (not called in this script)",
+  "pvlib_ground_linearity_check_mar2020": {
+    "sum_at_albedo0p83_over_sum_at_albedo0p25": 3.32,
+    "expected": 3.32
+  },
+  "decomposition": [
+    {
+      "month": "2019-06",
+      "albedo": 0.21,
+      "registered_check_pct": 1.149,
+      "field_part_pct": 0.107,
+      "albedo_part_pct": 1.042,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2019-07",
+      "albedo": 0.22,
+      "registered_check_pct": 0.991,
+      "field_part_pct": 0.207,
+      "albedo_part_pct": 0.784,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2019-08",
+      "albedo": 0.22,
+      "registered_check_pct": 0.666,
+      "field_part_pct": 0.034,
+      "albedo_part_pct": 0.633,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2019-09",
+      "albedo": 0.23,
+      "registered_check_pct": 0.384,
+      "field_part_pct": 0.056,
+      "albedo_part_pct": 0.327,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2019-10",
+      "albedo": 0.24,
+      "registered_check_pct": 0.225,
+      "field_part_pct": 0.109,
+      "albedo_part_pct": 0.116,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2020-03",
+      "albedo": 0.83,
+      "registered_check_pct": 8.011,
+      "field_part_pct": 0.573,
+      "albedo_part_pct": 8.584,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2020-04",
+      "albedo": 0.55,
+      "registered_check_pct": 5.403,
+      "field_part_pct": 0.193,
+      "albedo_part_pct": 5.596,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2020-05",
+      "albedo": 0.13,
+      "registered_check_pct": 2.834,
+      "field_part_pct": 0.025,
+      "albedo_part_pct": 2.81,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2020-06",
+      "albedo": 0.15,
+      "registered_check_pct": 2.62,
+      "field_part_pct": 0.015,
+      "albedo_part_pct": 2.605,
+      "field_part_pass_lt2pct": true
+    },
+    {
+      "month": "2020-07",
+      "albedo": 0.18,
+      "registered_check_pct": 1.818,
+      "field_part_pct": 0.04,
+      "albedo_part_pct": 1.778,
+      "field_part_pass_lt2pct": true
+    }
+  ],
+  "finding": "The registered E5 check fails only because of the albedo correction (fixed 0.25 -> monthly measured albedo, up to 0.83), which E5 is SUPPOSED to apply. The ground-field change itself (shaded/sky-obstructed SRVF field vs unshaded GHI) is 0.015-0.573% in every month \u2014 all far below 2%.",
+  "bound_vs_reported_ghi": {
+    "worst_ratio_all_hours": 2.318,
+    "worst_hour_local": "2020-05-10 20:30:00-09:00",
+    "worst_hour_month": "2020-05",
+    "worst_hour_front_ground_W_m2": 0.42,
+    "worst_hour_ghi_reported_W_m2": 5.57,
+    "worst_hour_ghi_consistent_W_m2": 13.54,
+    "worst_hour_dni_W_m2": 18.7,
+    "worst_hour_dhi_W_m2": 11.6,
+    "worst_hour_zen_deg": 84.0,
+    "worst_ratio_ghi_gt50_W_m2": 1.6755,
+    "worst_ratio_ghi_gt50_month": "2020-03",
+    "worst_ratio_vs_consistent_ghi_ghi_gt50": 0.9971,
+    "interpretation": "The model builds its ground field from DNI/DHI, never from reported GHI, and conserves energy against the DNI/DHI-consistent horizontal irradiance (worst 0.9971). The excess vs reported GHI is the NASA POWER closure gap (DNI*cos+DHI vs reported GHI, up to 68% at low-sun March hours) \u2014 a weather-input discrepancy, not model energy creation. The registered bound as literally worded (reported GHI) therefore fails; against the consistent irradiance it passes."
+  }
+}

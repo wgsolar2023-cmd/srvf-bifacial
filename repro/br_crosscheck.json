@@ -1,0 +1,818 @@
+{
+ "note": "Post-hoc ray-tracing cross-check of SRVF monthly Qrear with bifacial_radiance\n(cumulative sky, gencumulativesky). Not part of the preregistered analysis.\nGeometry as SRVF validation: one row of 4 portrait modules 0.99 x 1.65 m, 0.25 m gaps,\n60 deg tilt, south, clearance h (lower edge); sensors: 9 along slope on the two middle\nmodules. Monthly albedo from Pike Fig. 5; included-day windows as in pike_validation.py.\ngencumulativesky is called with Radiance's west-positive longitude (-o 147.7 -m 150);\nbifacial_radiance 0.5.4's genCumSky passes east-positive values (-147.7, -150), which\nshifts solar time by ~18 min at this site.\nUsage: python br_crosscheck.py REPRO_DIR OUT_JSON WORK_DIR",
+ "bifacial_radiance": "0.5.4",
+ "months": [
+  "2019-06",
+  "2019-07",
+  "2019-08",
+  "2019-09",
+  "2019-10",
+  "2020-03",
+  "2020-04",
+  "2020-05",
+  "2020-06",
+  "2020-07"
+ ],
+ "measured_qrear_pct": [
+  23.0,
+  21.0,
+  16.0,
+  13.0,
+  13.0,
+  28.0,
+  25.0,
+  18.0,
+  22.0,
+  22.0
+ ],
+ "runs": {
+  "nasa_power": {
+   "0.4": {
+    "monthly": [
+     {
+      "front_kwh_m2": 175.5,
+      "rear_kwh_m2": 46.86,
+      "qrear_pct": 19.81
+     },
+     {
+      "front_kwh_m2": 142.98,
+      "rear_kwh_m2": 36.29,
+      "qrear_pct": 19.03
+     },
+     {
+      "front_kwh_m2": 125.65,
+      "rear_kwh_m2": 26.2,
+      "qrear_pct": 16.22
+     },
+     {
+      "front_kwh_m2": 109.89,
+      "rear_kwh_m2": 17.92,
+      "qrear_pct": 13.18
+     },
+     {
+      "front_kwh_m2": 49.73,
+      "rear_kwh_m2": 7.44,
+      "qrear_pct": 12.23
+     },
+     {
+      "front_kwh_m2": 75.96,
+      "rear_kwh_m2": 24.2,
+      "qrear_pct": 22.71
+     },
+     {
+      "front_kwh_m2": 166.88,
+      "rear_kwh_m2": 50.27,
+      "qrear_pct": 21.76
+     },
+     {
+      "front_kwh_m2": 191.29,
+      "rear_kwh_m2": 34.92,
+      "qrear_pct": 14.51
+     },
+     {
+      "front_kwh_m2": 66.63,
+      "rear_kwh_m2": 16.06,
+      "qrear_pct": 18.26
+     },
+     {
+      "front_kwh_m2": 142.06,
+      "rear_kwh_m2": 34.96,
+      "qrear_pct": 18.56
+     }
+    ],
+    "qrear_rmse_pp": 3.02,
+    "qrear_bias_pp": -2.47
+   },
+   "0.5": {
+    "monthly": [
+     {
+      "front_kwh_m2": 176.11,
+      "rear_kwh_m2": 47.51,
+      "qrear_pct": 19.97
+     },
+     {
+      "front_kwh_m2": 142.58,
+      "rear_kwh_m2": 36.83,
+      "qrear_pct": 19.3
+     },
+     {
+      "front_kwh_m2": 125.4,
+      "rear_kwh_m2": 26.76,
+      "qrear_pct": 16.53
+     },
+     {
+      "front_kwh_m2": 109.54,
+      "rear_kwh_m2": 18.35,
+      "qrear_pct": 13.49
+     },
+     {
+      "front_kwh_m2": 49.57,
+      "rear_kwh_m2": 7.58,
+      "qrear_pct": 12.47
+     },
+     {
+      "front_kwh_m2": 76.11,
+      "rear_kwh_m2": 25.18,
+      "qrear_pct": 23.37
+     },
+     {
+      "front_kwh_m2": 166.42,
+      "rear_kwh_m2": 51.9,
+      "qrear_pct": 22.35
+     },
+     {
+      "front_kwh_m2": 189.29,
+      "rear_kwh_m2": 35.5,
+      "qrear_pct": 14.85
+     },
+     {
+      "front_kwh_m2": 66.32,
+      "rear_kwh_m2": 16.29,
+      "qrear_pct": 18.53
+     },
+     {
+      "front_kwh_m2": 142.33,
+      "rear_kwh_m2": 35.58,
+      "qrear_pct": 18.8
+     }
+    ],
+    "qrear_rmse_pp": 2.71,
+    "qrear_bias_pp": -2.13
+   },
+   "0.6": {
+    "monthly": [
+     {
+      "front_kwh_m2": 175.7,
+      "rear_kwh_m2": 48.22,
+      "qrear_pct": 20.24
+     },
+     {
+      "front_kwh_m2": 142.4,
+      "rear_kwh_m2": 37.4,
+      "qrear_pct": 19.55
+     },
+     {
+      "front_kwh_m2": 125.71,
+      "rear_kwh_m2": 27.16,
+      "qrear_pct": 16.7
+     },
+     {
+      "front_kwh_m2": 109.83,
+      "rear_kwh_m2": 18.7,
+      "qrear_pct": 13.68
+     },
+     {
+      "front_kwh_m2": 49.56,
+      "rear_kwh_m2": 7.69,
+      "qrear_pct": 12.62
+     },
+     {
+      "front_kwh_m2": 76.14,
+      "rear_kwh_m2": 25.97,
+      "qrear_pct": 23.9
+     },
+     {
+      "front_kwh_m2": 166.62,
+      "rear_kwh_m2": 53.33,
+      "qrear_pct": 22.79
+     },
+     {
+      "front_kwh_m2": 191.13,
+      "rear_kwh_m2": 35.95,
+      "qrear_pct": 14.88
+     },
+     {
+      "front_kwh_m2": 66.21,
+      "rear_kwh_m2": 16.45,
+      "qrear_pct": 18.7
+     },
+     {
+      "front_kwh_m2": 142.26,
+      "rear_kwh_m2": 35.84,
+      "qrear_pct": 18.92
+     }
+    ],
+    "qrear_rmse_pp": 2.5,
+    "qrear_bias_pp": -1.9
+   },
+   "0.7": {
+    "monthly": [
+     {
+      "front_kwh_m2": 175.42,
+      "rear_kwh_m2": 48.77,
+      "qrear_pct": 20.45
+     },
+     {
+      "front_kwh_m2": 143.0,
+      "rear_kwh_m2": 37.69,
+      "qrear_pct": 19.61
+     },
+     {
+      "front_kwh_m2": 125.91,
+      "rear_kwh_m2": 27.52,
+      "qrear_pct": 16.86
+     },
+     {
+      "front_kwh_m2": 109.79,
+      "rear_kwh_m2": 18.97,
+      "qrear_pct": 13.85
+     },
+     {
+      "front_kwh_m2": 49.57,
+      "rear_kwh_m2": 7.81,
+      "qrear_pct": 12.79
+     },
+     {
+      "front_kwh_m2": 76.19,
+      "rear_kwh_m2": 26.59,
+      "qrear_pct": 24.32
+     },
+     {
+      "front_kwh_m2": 167.0,
+      "rear_kwh_m2": 54.43,
+      "qrear_pct": 23.11
+     },
+     {
+      "front_kwh_m2": 190.24,
+      "rear_kwh_m2": 36.22,
+      "qrear_pct": 15.03
+     },
+     {
+      "front_kwh_m2": 66.34,
+      "rear_kwh_m2": 16.56,
+      "qrear_pct": 18.78
+     },
+     {
+      "front_kwh_m2": 142.41,
+      "rear_kwh_m2": 36.17,
+      "qrear_pct": 19.04
+     }
+    ],
+    "qrear_rmse_pp": 2.35,
+    "qrear_bias_pp": -1.72
+   },
+   "0.8": {
+    "monthly": [
+     {
+      "front_kwh_m2": 175.26,
+      "rear_kwh_m2": 49.55,
+      "qrear_pct": 20.72
+     },
+     {
+      "front_kwh_m2": 142.69,
+      "rear_kwh_m2": 38.21,
+      "qrear_pct": 19.85
+     },
+     {
+      "front_kwh_m2": 125.36,
+      "rear_kwh_m2": 27.81,
+      "qrear_pct": 17.07
+     },
+     {
+      "front_kwh_m2": 109.73,
+      "rear_kwh_m2": 19.26,
+      "qrear_pct": 14.04
+     },
+     {
+      "front_kwh_m2": 49.44,
+      "rear_kwh_m2": 7.84,
+      "qrear_pct": 12.87
+     },
+     {
+      "front_kwh_m2": 75.9,
+      "rear_kwh_m2": 27.17,
+      "qrear_pct": 24.78
+     },
+     {
+      "front_kwh_m2": 166.78,
+      "rear_kwh_m2": 55.36,
+      "qrear_pct": 23.42
+     },
+     {
+      "front_kwh_m2": 190.83,
+      "rear_kwh_m2": 36.5,
+      "qrear_pct": 15.09
+     },
+     {
+      "front_kwh_m2": 66.3,
+      "rear_kwh_m2": 16.74,
+      "qrear_pct": 18.95
+     },
+     {
+      "front_kwh_m2": 142.07,
+      "rear_kwh_m2": 36.79,
+      "qrear_pct": 19.34
+     }
+    ],
+    "qrear_rmse_pp": 2.16,
+    "qrear_bias_pp": -1.49
+   },
+   "0.9": {
+    "monthly": [
+     {
+      "front_kwh_m2": 176.3,
+      "rear_kwh_m2": 49.71,
+      "qrear_pct": 20.67
+     },
+     {
+      "front_kwh_m2": 143.01,
+      "rear_kwh_m2": 38.68,
+      "qrear_pct": 20.01
+     },
+     {
+      "front_kwh_m2": 125.61,
+      "rear_kwh_m2": 28.11,
+      "qrear_pct": 17.19
+     },
+     {
+      "front_kwh_m2": 109.55,
+      "rear_kwh_m2": 19.43,
+      "qrear_pct": 14.16
+     },
+     {
+      "front_kwh_m2": 49.8,
+      "rear_kwh_m2": 7.91,
+      "qrear_pct": 12.89
+     },
+     {
+      "front_kwh_m2": 75.6,
+      "rear_kwh_m2": 27.61,
+      "qrear_pct": 25.14
+     },
+     {
+      "front_kwh_m2": 166.52,
+      "rear_kwh_m2": 56.35,
+      "qrear_pct": 23.77
+     },
+     {
+      "front_kwh_m2": 190.55,
+      "rear_kwh_m2": 36.8,
+      "qrear_pct": 15.21
+     },
+     {
+      "front_kwh_m2": 66.29,
+      "rear_kwh_m2": 16.77,
+      "qrear_pct": 18.98
+     },
+     {
+      "front_kwh_m2": 142.39,
+      "rear_kwh_m2": 36.92,
+      "qrear_pct": 19.35
+     }
+    ],
+    "qrear_rmse_pp": 2.07,
+    "qrear_bias_pp": -1.36
+   },
+   "1.0": {
+    "monthly": [
+     {
+      "front_kwh_m2": 175.76,
+      "rear_kwh_m2": 50.19,
+      "qrear_pct": 20.88
+     },
+     {
+      "front_kwh_m2": 143.11,
+      "rear_kwh_m2": 38.86,
+      "qrear_pct": 20.07
+     },
+     {
+      "front_kwh_m2": 125.9,
+      "rear_kwh_m2": 28.35,
+      "qrear_pct": 17.28
+     },
+     {
+      "front_kwh_m2": 109.66,
+      "rear_kwh_m2": 19.59,
+      "qrear_pct": 14.25
+     },
+     {
+      "front_kwh_m2": 49.48,
+      "rear_kwh_m2": 7.96,
+      "qrear_pct": 13.03
+     },
+     {
+      "front_kwh_m2": 75.9,
+      "rear_kwh_m2": 28.05,
+      "qrear_pct": 25.37
+     },
+     {
+      "front_kwh_m2": 166.86,
+      "rear_kwh_m2": 56.93,
+      "qrear_pct": 23.91
+     },
+     {
+      "front_kwh_m2": 190.55,
+      "rear_kwh_m2": 37.06,
+      "qrear_pct": 15.31
+     },
+     {
+      "front_kwh_m2": 66.35,
+      "rear_kwh_m2": 17.0,
+      "qrear_pct": 19.17
+     },
+     {
+      "front_kwh_m2": 141.7,
+      "rear_kwh_m2": 37.09,
+      "qrear_pct": 19.5
+     }
+    ],
+    "qrear_rmse_pp": 1.95,
+    "qrear_bias_pp": -1.22
+   }
+  },
+  "pvgis_era5": {
+   "0.4": {
+    "monthly": [
+     {
+      "front_kwh_m2": 194.64,
+      "rear_kwh_m2": 56.28,
+      "qrear_pct": 21.08
+     },
+     {
+      "front_kwh_m2": 171.69,
+      "rear_kwh_m2": 46.5,
+      "qrear_pct": 20.03
+     },
+     {
+      "front_kwh_m2": 126.42,
+      "rear_kwh_m2": 23.8,
+      "qrear_pct": 14.9
+     },
+     {
+      "front_kwh_m2": 122.97,
+      "rear_kwh_m2": 15.71,
+      "qrear_pct": 10.65
+     },
+     {
+      "front_kwh_m2": 57.13,
+      "rear_kwh_m2": 6.7,
+      "qrear_pct": 9.87
+     },
+     {
+      "front_kwh_m2": 74.16,
+      "rear_kwh_m2": 21.23,
+      "qrear_pct": 20.92
+     },
+     {
+      "front_kwh_m2": 161.3,
+      "rear_kwh_m2": 45.45,
+      "qrear_pct": 20.66
+     },
+     {
+      "front_kwh_m2": 205.13,
+      "rear_kwh_m2": 40.57,
+      "qrear_pct": 15.52
+     },
+     {
+      "front_kwh_m2": 80.4,
+      "rear_kwh_m2": 20.57,
+      "qrear_pct": 19.15
+     },
+     {
+      "front_kwh_m2": 148.13,
+      "rear_kwh_m2": 39.03,
+      "qrear_pct": 19.6
+     }
+    ],
+    "qrear_rmse_pp": 3.32,
+    "qrear_bias_pp": -2.86
+   },
+   "0.5": {
+    "monthly": [
+     {
+      "front_kwh_m2": 193.12,
+      "rear_kwh_m2": 56.43,
+      "qrear_pct": 21.26
+     },
+     {
+      "front_kwh_m2": 171.57,
+      "rear_kwh_m2": 47.08,
+      "qrear_pct": 20.24
+     },
+     {
+      "front_kwh_m2": 126.45,
+      "rear_kwh_m2": 24.36,
+      "qrear_pct": 15.18
+     },
+     {
+      "front_kwh_m2": 123.67,
+      "rear_kwh_m2": 16.2,
+      "qrear_pct": 10.89
+     },
+     {
+      "front_kwh_m2": 57.14,
+      "rear_kwh_m2": 6.85,
+      "qrear_pct": 10.07
+     },
+     {
+      "front_kwh_m2": 73.86,
+      "rear_kwh_m2": 22.14,
+      "qrear_pct": 21.68
+     },
+     {
+      "front_kwh_m2": 161.21,
+      "rear_kwh_m2": 46.99,
+      "qrear_pct": 21.21
+     },
+     {
+      "front_kwh_m2": 203.63,
+      "rear_kwh_m2": 41.08,
+      "qrear_pct": 15.78
+     },
+     {
+      "front_kwh_m2": 80.29,
+      "rear_kwh_m2": 20.86,
+      "qrear_pct": 19.38
+     },
+     {
+      "front_kwh_m2": 148.68,
+      "rear_kwh_m2": 39.43,
+      "qrear_pct": 19.7
+     }
+    ],
+    "qrear_rmse_pp": 2.98,
+    "qrear_bias_pp": -2.56
+   },
+   "0.6": {
+    "monthly": [
+     {
+      "front_kwh_m2": 194.13,
+      "rear_kwh_m2": 57.54,
+      "qrear_pct": 21.49
+     },
+     {
+      "front_kwh_m2": 171.68,
+      "rear_kwh_m2": 47.81,
+      "qrear_pct": 20.47
+     },
+     {
+      "front_kwh_m2": 126.08,
+      "rear_kwh_m2": 24.95,
+      "qrear_pct": 15.53
+     },
+     {
+      "front_kwh_m2": 123.36,
+      "rear_kwh_m2": 16.59,
+      "qrear_pct": 11.14
+     },
+     {
+      "front_kwh_m2": 56.93,
+      "rear_kwh_m2": 6.96,
+      "qrear_pct": 10.23
+     },
+     {
+      "front_kwh_m2": 73.91,
+      "rear_kwh_m2": 22.87,
+      "qrear_pct": 22.22
+     },
+     {
+      "front_kwh_m2": 161.19,
+      "rear_kwh_m2": 48.38,
+      "qrear_pct": 21.7
+     },
+     {
+      "front_kwh_m2": 205.04,
+      "rear_kwh_m2": 41.51,
+      "qrear_pct": 15.83
+     },
+     {
+      "front_kwh_m2": 80.19,
+      "rear_kwh_m2": 21.1,
+      "qrear_pct": 19.58
+     },
+     {
+      "front_kwh_m2": 149.44,
+      "rear_kwh_m2": 39.85,
+      "qrear_pct": 19.79
+     }
+    ],
+    "qrear_rmse_pp": 2.71,
+    "qrear_bias_pp": -2.3
+   },
+   "0.7": {
+    "monthly": [
+     {
+      "front_kwh_m2": 194.9,
+      "rear_kwh_m2": 57.93,
+      "qrear_pct": 21.54
+     },
+     {
+      "front_kwh_m2": 171.09,
+      "rear_kwh_m2": 48.47,
+      "qrear_pct": 20.75
+     },
+     {
+      "front_kwh_m2": 125.79,
+      "rear_kwh_m2": 25.37,
+      "qrear_pct": 15.78
+     },
+     {
+      "front_kwh_m2": 122.5,
+      "rear_kwh_m2": 16.91,
+      "qrear_pct": 11.4
+     },
+     {
+      "front_kwh_m2": 57.17,
+      "rear_kwh_m2": 7.04,
+      "qrear_pct": 10.31
+     },
+     {
+      "front_kwh_m2": 73.71,
+      "rear_kwh_m2": 23.45,
+      "qrear_pct": 22.69
+     },
+     {
+      "front_kwh_m2": 161.05,
+      "rear_kwh_m2": 49.54,
+      "qrear_pct": 22.11
+     },
+     {
+      "front_kwh_m2": 205.03,
+      "rear_kwh_m2": 42.0,
+      "qrear_pct": 15.98
+     },
+     {
+      "front_kwh_m2": 80.46,
+      "rear_kwh_m2": 21.14,
+      "qrear_pct": 19.56
+     },
+     {
+      "front_kwh_m2": 147.97,
+      "rear_kwh_m2": 40.2,
+      "qrear_pct": 20.08
+     }
+    ],
+    "qrear_rmse_pp": 2.5,
+    "qrear_bias_pp": -2.08
+   },
+   "0.8": {
+    "monthly": [
+     {
+      "front_kwh_m2": 194.28,
+      "rear_kwh_m2": 59.0,
+      "qrear_pct": 21.9
+     },
+     {
+      "front_kwh_m2": 171.06,
+      "rear_kwh_m2": 49.27,
+      "qrear_pct": 21.02
+     },
+     {
+      "front_kwh_m2": 126.02,
+      "rear_kwh_m2": 25.64,
+      "qrear_pct": 15.89
+     },
+     {
+      "front_kwh_m2": 123.57,
+      "rear_kwh_m2": 17.19,
+      "qrear_pct": 11.48
+     },
+     {
+      "front_kwh_m2": 57.0,
+      "rear_kwh_m2": 7.12,
+      "qrear_pct": 10.44
+     },
+     {
+      "front_kwh_m2": 74.08,
+      "rear_kwh_m2": 24.05,
+      "qrear_pct": 23.04
+     },
+     {
+      "front_kwh_m2": 161.33,
+      "rear_kwh_m2": 50.52,
+      "qrear_pct": 22.42
+     },
+     {
+      "front_kwh_m2": 204.44,
+      "rear_kwh_m2": 42.34,
+      "qrear_pct": 16.13
+     },
+     {
+      "front_kwh_m2": 80.51,
+      "rear_kwh_m2": 21.41,
+      "qrear_pct": 19.75
+     },
+     {
+      "front_kwh_m2": 149.6,
+      "rear_kwh_m2": 40.57,
+      "qrear_pct": 20.05
+     }
+    ],
+    "qrear_rmse_pp": 2.32,
+    "qrear_bias_pp": -1.89
+   },
+   "0.9": {
+    "monthly": [
+     {
+      "front_kwh_m2": 193.23,
+      "rear_kwh_m2": 58.97,
+      "qrear_pct": 21.98
+     },
+     {
+      "front_kwh_m2": 171.89,
+      "rear_kwh_m2": 49.22,
+      "qrear_pct": 20.92
+     },
+     {
+      "front_kwh_m2": 125.76,
+      "rear_kwh_m2": 25.77,
+      "qrear_pct": 15.99
+     },
+     {
+      "front_kwh_m2": 123.43,
+      "rear_kwh_m2": 17.36,
+      "qrear_pct": 11.59
+     },
+     {
+      "front_kwh_m2": 56.76,
+      "rear_kwh_m2": 7.18,
+      "qrear_pct": 10.56
+     },
+     {
+      "front_kwh_m2": 73.79,
+      "rear_kwh_m2": 24.41,
+      "qrear_pct": 23.37
+     },
+     {
+      "front_kwh_m2": 160.66,
+      "rear_kwh_m2": 51.25,
+      "qrear_pct": 22.73
+     },
+     {
+      "front_kwh_m2": 202.88,
+      "rear_kwh_m2": 42.69,
+      "qrear_pct": 16.34
+     },
+     {
+      "front_kwh_m2": 80.35,
+      "rear_kwh_m2": 21.57,
+      "qrear_pct": 19.9
+     },
+     {
+      "front_kwh_m2": 147.96,
+      "rear_kwh_m2": 40.96,
+      "qrear_pct": 20.38
+     }
+    ],
+    "qrear_rmse_pp": 2.13,
+    "qrear_bias_pp": -1.72
+   },
+   "1.0": {
+    "monthly": [
+     {
+      "front_kwh_m2": 195.1,
+      "rear_kwh_m2": 59.3,
+      "qrear_pct": 21.91
+     },
+     {
+      "front_kwh_m2": 171.08,
+      "rear_kwh_m2": 49.45,
+      "qrear_pct": 21.08
+     },
+     {
+      "front_kwh_m2": 126.24,
+      "rear_kwh_m2": 26.17,
+      "qrear_pct": 16.14
+     },
+     {
+      "front_kwh_m2": 123.18,
+      "rear_kwh_m2": 17.58,
+      "qrear_pct": 11.74
+     },
+     {
+      "front_kwh_m2": 56.84,
+      "rear_kwh_m2": 7.24,
+      "qrear_pct": 10.62
+     },
+     {
+      "front_kwh_m2": 73.44,
+      "rear_kwh_m2": 24.76,
+      "qrear_pct": 23.7
+     },
+     {
+      "front_kwh_m2": 160.78,
+      "rear_kwh_m2": 52.0,
+      "qrear_pct": 22.97
+     },
+     {
+      "front_kwh_m2": 203.38,
+      "rear_kwh_m2": 42.87,
+      "qrear_pct": 16.36
+     },
+     {
+      "front_kwh_m2": 79.81,
+      "rear_kwh_m2": 21.66,
+      "qrear_pct": 20.06
+     },
+     {
+      "front_kwh_m2": 148.69,
+      "rear_kwh_m2": 41.41,
+      "qrear_pct": 20.48
+     }
+    ],
+    "qrear_rmse_pp": 2.0,
+    "qrear_bias_pp": -1.59
+   }
+  }
+ }
+}

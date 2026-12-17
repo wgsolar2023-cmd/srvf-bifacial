@@ -1,0 +1,15 @@
+{
+ "note": "Check of the cumulative-sky approximation: June 2019, every third day (1,4,...,28),\nh = 0.70 m, NASA POWER weather; hourly gendaylit vs gencumulativesky over the same days.\nUsage: python br_hourly_check.py REPRO_DIR OUT_JSON WORK_DIR",
+ "cumulative_sky": {
+  "front_kwh_m2": 59.62,
+  "rear_kwh_m2": 16.26,
+  "qrear_pct": 20.15
+ },
+ "hourly_gendaylit": {
+  "front_kwh_m2": 59.38,
+  "rear_kwh_m2": 17.47,
+  "qrear_pct": 21.37,
+  "hours": 200
+ },
+ "seconds": 2013
+}

@@ -1,0 +1,6 @@
+pvlib==0.16.1
+bifacialvf==0.2.0
+numpy
+pandas
+scipy
+matplotlib

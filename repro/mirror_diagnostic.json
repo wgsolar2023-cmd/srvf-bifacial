@@ -1,0 +1,37 @@
+{
+  "registered_mirrored": {
+    "monthly_rear_sum_wh_m2": 60783.9,
+    "monthly_ground_unit_sum_wh_m2": 126188.1,
+    "monthly_sky_beam_sum_wh_m2": 34284.4,
+    "w_rowsum_mean": 0.7499,
+    "slope_points_x_range": [
+      -0.773,
+      -0.052
+    ],
+    "noon_shadow_cells": 32,
+    "noon_shadow_x_range": [
+      0.62,
+      0.88
+    ],
+    "n_rear_dot_slope_dir": -0.866
+  },
+  "corrected_south_facing": {
+    "monthly_rear_sum_wh_m2": 57701.3,
+    "monthly_ground_unit_sum_wh_m2": 111508.8,
+    "monthly_sky_beam_sum_wh_m2": 34284.4,
+    "w_rowsum_mean": 0.7493,
+    "slope_points_x_range": [
+      0.052,
+      0.773
+    ],
+    "noon_shadow_cells": 143,
+    "noon_shadow_x_range": [
+      0.62,
+      2.62
+    ],
+    "n_rear_dot_slope_dir": 0.0
+  },
+  "rear_diff_registered_minus_corrected_pct": 5.34,
+  "ground_unit_diff_pct": 13.16,
+  "verdict": "CONFIRMED: registered geometry overestimates June rear irradiance by +5.34% vs the corrected south-facing rectangle; n_rear is not perpendicular to the registered rectangle (-0.866 at 60 deg, should be 0). Registered pipeline keeps the A1 geometry; a fix needs an amendment + domain review (A10)."
+}

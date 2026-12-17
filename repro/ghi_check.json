@@ -1,0 +1,82 @@
+{
+  "months": [
+    {
+      "month": "2019-06",
+      "days_included": "2019-06-01:2019-06-30",
+      "ghi_meas_kwh_m2": 183.0,
+      "ghi_nasa_kwh_m2": 175.9,
+      "rel_diff_pct": -3.88
+    },
+    {
+      "month": "2019-07",
+      "days_included": "2019-07-01:2019-07-31",
+      "ghi_meas_kwh_m2": 147.0,
+      "ghi_nasa_kwh_m2": 138.2,
+      "rel_diff_pct": -5.99
+    },
+    {
+      "month": "2019-08",
+      "days_included": "2019-08-01:2019-08-31",
+      "ghi_meas_kwh_m2": 110.0,
+      "ghi_nasa_kwh_m2": 104.5,
+      "rel_diff_pct": -5.0
+    },
+    {
+      "month": "2019-09",
+      "days_included": "2019-09-01:2019-09-30",
+      "ghi_meas_kwh_m2": 75.0,
+      "ghi_nasa_kwh_m2": 72.5,
+      "rel_diff_pct": -3.33
+    },
+    {
+      "month": "2019-10",
+      "days_included": "2019-10-01:2019-10-31",
+      "ghi_meas_kwh_m2": 24.0,
+      "ghi_nasa_kwh_m2": 24.7,
+      "rel_diff_pct": 2.92
+    },
+    {
+      "month": "2020-03",
+      "days_included": "2020-03-15:2020-03-31",
+      "ghi_meas_kwh_m2": 64.0,
+      "ghi_nasa_kwh_m2": 71.1,
+      "rel_diff_pct": 11.09
+    },
+    {
+      "month": "2020-04",
+      "days_included": "2020-04-01:2020-04-30",
+      "ghi_meas_kwh_m2": 119.0,
+      "ghi_nasa_kwh_m2": 122.8,
+      "rel_diff_pct": 3.19
+    },
+    {
+      "month": "2020-05",
+      "days_included": "2020-05-01:2020-05-31",
+      "ghi_meas_kwh_m2": 182.0,
+      "ghi_nasa_kwh_m2": 174.1,
+      "rel_diff_pct": -4.34
+    },
+    {
+      "month": "2020-06",
+      "days_included": "2020-06-01:2020-06-12",
+      "ghi_meas_kwh_m2": 162.0,
+      "ghi_nasa_kwh_m2": 153.1,
+      "rel_diff_pct": -5.49
+    },
+    {
+      "month": "2020-07",
+      "days_included": "2020-07-02:2020-07-31",
+      "ghi_meas_kwh_m2": 155.0,
+      "ghi_nasa_kwh_m2": 145.7,
+      "rel_diff_pct": -6.0
+    }
+  ],
+  "mean_rel_diff_pct": -1.68,
+  "range_excl_mar_pct": [
+    -6.0,
+    3.19
+  ],
+  "mar_2020_rel_diff_pct": 11.09,
+  "basis": "full-month comparison for every month: digitised Pike Fig. 2 bars vs NASA POWER monthly sums",
+  "note": "An earlier -4.6% mean-bias figure did not reproduce from these columns under any standard definition and was withdrawn; see the comment header of pike2021_validation_data.csv."
+}

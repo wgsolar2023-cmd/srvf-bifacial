@@ -1,0 +1,58 @@
+TMY rows: 8760  span: 2006-01-01 08:00:00+08:00 .. 2015-09-01 07:00:00+08:00
+tilt 0 deg, h = 0.40 m ...
+tilt 0 deg, h = 0.70 m ...
+tilt 0 deg, h = 1.00 m ...
+tilt 10 deg, h = 0.40 m ...
+tilt 10 deg, h = 0.70 m ...
+tilt 10 deg, h = 1.00 m ...
+tilt 10 deg, h = 0.10 m ...
+tilt 10 deg, h = 0.20 m ...
+tilt 10 deg, h = 0.30 m ...
+  self-check rear vs direct srvf: 0.0000%
+tilt 20 deg, h = 0.40 m ...
+tilt 20 deg, h = 0.70 m ...
+tilt 20 deg, h = 1.00 m ...
+tilt 30 deg, h = 0.40 m ...
+tilt 30 deg, h = 0.70 m ...
+tilt 30 deg, h = 1.00 m ...
+H5' sensitivity (delta pp vs base): {'albedo_0.15': -2.43, 'albedo_0.25': 2.3, 'h_0.40': -1.74, 'h_1.00': 1.24, 'tilt_0': -1.02, 'tilt_20': 1.5}
+# Singapore Qrear bounds (H3') and sensitivity (H5')
+
+Model: SRVF via pike_model.Precompute, A9 J1 stretched grid, A10/A12-corrected geometry. Front POA: E5 treatment (Perez beam+sky + albedo x SRVF front ground term).
+Weather: PVGIS-ERA5 TMY Singapore (1.35 N, 103.82 E), 8760 h.
+Qrear is Eq. 4 as printed with BF = 0.94 (Pike module measured bifaciality). Raw rear share reported alongside.
+
+**Mandatory label (A15 Fix 2):** Singapore values are model predictions outside the validated tilt range (60 deg, Fairbanks 64.8 N); close-mounted values are outside the swept clearance range 0.40-1.00 m. The application also extrapolates in latitude, solar geometry and climate (64.8 N to 1.35 N: near-zenith sun, a different under-module shadow position, and a high diffuse fraction). Absolute rear kWh/m2/yr inherits the E5 front-POA treatment and was not itself validated; H2 validated the Qrear share only.
+
+## Annual Qrear, Eq. 4 with BF = 0.94 (%)
+
+Rows: tilt (deg). Columns: h (m) / albedo.
+
+- tilt 0: h0.40/a0.20: 7.64  h0.40/a0.50: 17.03  h0.70/a0.20: 9.92  h0.70/a0.50: 21.41  h1.00/a0.20: 11.41  h1.00/a0.50: 24.14
+- tilt 10: h0.40/a0.20: 9.2  h0.40/a0.50: 19.75  h0.70/a0.20: 10.94  h0.70/a0.50: 23.01  h1.00/a0.20: 12.18  h1.00/a0.50: 25.22
+- tilt 20: h0.40/a0.20: 10.97  h0.40/a0.50: 22.2  h0.70/a0.20: 12.44  h0.70/a0.50: 24.87  h1.00/a0.20: 13.44  h1.00/a0.50: 26.63
+- tilt 30: h0.40/a0.20: 13.25  h0.40/a0.50: 24.84  h0.70/a0.20: 14.46  h0.70/a0.50: 26.98  h1.00/a0.20: 15.29  h1.00/a0.50: 28.4
+
+## Close-mounted, tilt 10 (extrapolation, Eq. 4 %)
+- h 0.10 m: a0.20: 5.63  a0.50: 12.58
+- h 0.20 m: a0.20: 7.07  a0.50: 15.56
+- h 0.30 m: a0.20: 8.3  a0.50: 18.01
+
+## Annual rear irradiance (kWh/m2/yr) — secondary to the share
+- tilt 0: h0.40/a0.20: 156.4  h0.40/a0.50: 391.0  h0.70/a0.20: 208.4  h0.70/a0.50: 521.1  h1.00/a0.20: 244.3  h1.00/a0.50: 610.7
+- tilt 10: h0.40/a0.20: 190.6  h0.40/a0.50: 468.6  h0.70/a0.20: 231.5  h0.70/a0.50: 570.9  h1.00/a0.20: 261.5  h1.00/a0.50: 645.8
+- tilt 20: h0.40/a0.20: 225.2  h0.40/a0.50: 531.7  h0.70/a0.20: 260.0  h0.70/a0.50: 618.8  h1.00/a0.20: 284.4  h1.00/a0.50: 679.8
+- tilt 30: h0.40/a0.20: 264.2  h0.40/a0.50: 591.1  h0.70/a0.20: 292.8  h0.70/a0.50: 662.4  h1.00/a0.20: 312.7  h1.00/a0.50: 712.2
+
+## H5' one-at-a-time sensitivity at tilt 10 / h 0.70 / albedo 0.20
+- base Qrear (Eq. 4): 10.94%
+- albedo_0.15: 8.51% (delta -2.43 pp)
+- albedo_0.25: 13.24% (delta +2.30 pp)
+- h_0.40: 9.2% (delta -1.74 pp)
+- h_1.00: 12.18% (delta +1.24 pp)
+- tilt_0: 9.92% (delta -1.02 pp)
+- tilt_20: 12.44% (delta +1.50 pp)
+
+## Self-check
+- rear vs direct srvf.rear_and_front_parts (500 daylight hours, tilt 10, h 0.70): 0.0% deviation
+

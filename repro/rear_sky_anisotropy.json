@@ -1,0 +1,13 @@
+{
+ "note": "Unobstructed rear-plane (tilt 120 deg, azimuth 0) sky diffuse over the ten included\nperiods: isotropic (DHI * (1+cos120)/2) vs pvlib Perez, for NASA POWER and PVGIS-ERA5.\nUsage (from this directory): python rear_sky_anisotropy.py   -> rear_sky_anisotropy.json",
+ "nasa_power": {
+  "isotropic_kwh_m2": 152.8,
+  "perez_kwh_m2": 138.2,
+  "isotropic_excess_pct": 10.6
+ },
+ "pvgis_era5": {
+  "isotropic_kwh_m2": 100.7,
+  "perez_kwh_m2": 120.7,
+  "isotropic_excess_pct": -16.6
+ }
+}
