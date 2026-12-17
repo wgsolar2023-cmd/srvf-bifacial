@@ -27,6 +27,8 @@ The ten scripts that write JSON results were re-run on 17 December 2026 (Python 
 
 `pike2021_validation_data.csv` holds values read from published figures (Pike et al. 2021). Weather: NASA POWER and PVGIS-ERA5. These keep their source terms.
 
+Archive of the paper: https://doi.org/10.5281/zenodo.25109896
+
 ## Licence and AI use
 
 Code: MIT (`LICENSE`). Third-party data keep their source terms. AI tools helped write this code; see `AI_ASSISTANCE.md`.
